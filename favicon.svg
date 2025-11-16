@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background -->
+  <rect width="100" height="100" fill="#0066cc" rx="20"/>
+  
+  <!-- Cog wheel (left) -->
+  <g transform="translate(30, 50)">
+    <circle cx="0" cy="0" r="12" fill="none" stroke="#00d9ff" stroke-width="2"/>
+    <rect x="-2" y="-18" width="4" height="8" fill="#00d9ff"/>
+    <rect x="-2" y="10" width="4" height="8" fill="#00d9ff"/>
+    <rect x="-18" y="-2" width="8" height="4" fill="#00d9ff"/>
+    <rect x="10" y="-2" width="8" height="4" fill="#00d9ff"/>
+    <rect x="-13" y="-13" width="6" height="6" fill="#00d9ff"/>
+    <rect x="7" y="-13" width="6" height="6" fill="#00d9ff"/>
+    <rect x="-13" y="7" width="6" height="6" fill="#00d9ff"/>
+    <rect x="7" y="7" width="6" height="6" fill="#00d9ff"/>
+    <circle cx="0" cy="0" r="5" fill="#00d9ff"/>
+  </g>
+  
+  <!-- Cog wheel (right) -->
+  <g transform="translate(70, 50)">
+    <circle cx="0" cy="0" r="12" fill="none" stroke="#ffffff" stroke-width="2"/>
+    <rect x="-2" y="-18" width="4" height="8" fill="#ffffff"/>
+    <rect x="-2" y="10" width="4" height="8" fill="#ffffff"/>
+    <rect x="-18" y="-2" width="8" height="4" fill="#ffffff"/>
+    <rect x="10" y="-2" width="8" height="4" fill="#ffffff"/>
+    <rect x="-13" y="-13" width="6" height="6" fill="#ffffff"/>
+    <rect x="7" y="-13" width="6" height="6" fill="#ffffff"/>
+    <rect x="-13" y="7" width="6" height="6" fill="#ffffff"/>
+    <rect x="7" y="7" width="6" height="6" fill="#ffffff"/>
+    <circle cx="0" cy="0" r="5" fill="#ffffff"/>
+  </g>
+  
+  <!-- Connecting lines (automation) -->
+  <line x1="42" y1="50" x2="58" y2="50" stroke="#00d9ff" stroke-width="2" stroke-dasharray="3,3"/>
+  <circle cx="50" cy="50" r="2" fill="#00d9ff"/>
+</svg>
